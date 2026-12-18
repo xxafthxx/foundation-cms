@@ -1,0 +1,22 @@
+# Local configuration / secrets
+app/config.local.php
+foundation_private/
+.env
+.env.*
+
+# User uploads (keep the folder only)
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+
+# Logs, caches, dependencies, OS/editor files
+*.log
+error_log
+vendor/
+node_modules/
+*.zip
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,9 @@
+Options -Indexes
+
+<FilesMatch "^(\.env|\.git|composer\.json|composer\.lock|setup\.sql|.*\.bak|.*\.backup|.*\.zip|debug\.log|error_log)$">
+  Require all denied
+</FilesMatch>
+
+<Files "config.php">
+  Require all denied
+</Files>

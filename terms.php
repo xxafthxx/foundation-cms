@@ -1,0 +1,1 @@
+<?php require __DIR__.'/app/db.php'; require __DIR__.'/app/header.php'; require __DIR__.'/app/page_helpers.php'; ?><main><?php page_hero('terms'); $s=section_data('terms','content'); ?><section class="content-section legal"><div class="container narrow"><h2><?= e($s['title']??'') ?></h2><?= nl2p($s['body']??'') ?></div></section></main><?php require __DIR__.'/app/footer.php'; ?>
